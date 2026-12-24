@@ -1,0 +1,33 @@
+# Alex Poon's personal site
+
+A one-page site in plain HTML, CSS, and JavaScript. There is no build step: The files here are the site.
+
+- `index.html`: All of the page's text, plus the search and social details in its `<head>`
+- `css/styles.css`: Colors, type, and layout
+- `js/main.js`: The mobile menu and the contact form
+- `404.html`: Shown when an address does not exist
+
+## Preview it
+
+Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
+
+## Before launch
+
+This command lists everything still to fill in or remove. It should print nothing on launch day.
+
+```sh
+grep -nE "FORM-ENDPOINT|PLACEHOLDER|PRE-LAUNCH|\[(VISIONSCRIBE|CLIENT)" index.html
+```
+
+1. Delete the `noindex` line in `index.html`. Until then, search engines are told to skip the site.
+2. Set the contact form's `action` to a form service, and send a test message. Use a form ID, not an email address: This repository is public.
+3. Add the VisionScribe image and the client site screenshot, each with alt text.
+4. Delete the `PLACEHOLDER` and `PRE-LAUNCH` comments.
+
+## Accessibility
+
+The target is the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. When you add an image, describe it in `alt`. When you change a color, keep text at a contrast of at least 4.5:1.
+
+## Credits
+
+The Inter typeface is used under the SIL Open Font License, in `fonts/LICENSE.txt`.
