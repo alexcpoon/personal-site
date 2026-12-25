@@ -161,27 +161,27 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .on-dark .prose { color: var(--on-dark); }
 
 /* Advocacy */
-.advocacy { display: grid; gap: 2.5rem; }
-.advocacy__lead { margin-top: 1rem; color: var(--navy); font-size: clamp(1.375rem, 1.1rem + 1.2vw, 1.875rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; text-wrap: balance; }
-.advocacy__points { display: grid; gap: 1.5rem; margin-top: 2rem; color: var(--text); }
-.advocacy__points h3 { margin-bottom: 0.25rem; font-size: 1.125rem; }
-.advocacy__photo { width: 100%; max-width: 30rem; }
-/* The three stripes under the photo pick up the colors of the shirt. */
-.advocacy__photo img { width: 100%; border-radius: 16px 16px 0 0; }
-.advocacy__photo::after { content: ""; display: block; height: 0.75rem; border-radius: 0 0 16px 16px; background: linear-gradient(90deg, #5b9ae0 0 33.33%, #d3b1e0 33.33% 66.66%, #fff 66.66%); }
+.advocacy { display: grid; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+.advocacy__copy { display: flex; flex-direction: column; justify-content: center; gap: 1.25rem; padding: clamp(1.75rem, 5vw, 4rem); color: var(--text); font-size: 1.125rem; }
+.advocacy__photo img { width: 100%; height: 100%; object-fit: cover; }
 
-.press { margin-top: clamp(3rem, 6vw, 4.5rem); }
-.press__title { padding-bottom: 1rem; border-bottom: 2px solid var(--navy); font-size: 1.5rem; }
-.press li { display: grid; gap: 0.25rem 2rem; padding-block: 1.25rem; border-bottom: 1px solid #cfd6e0; }
+.press { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.press__title { margin-bottom: 1.25rem; font-size: 1.5rem; }
+.press ul { display: grid; gap: 1rem; }
+.press li { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; padding: 1.5rem; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
 .press__outlet { color: var(--navy); font-weight: 700; }
-.press__outlet span { display: block; color: var(--text); font-size: 0.9375rem; font-weight: 400; }
-.press a { justify-self: start; font-weight: 500; }
-.press__year { color: var(--text); font-size: 0.9375rem; }
+.press__outlet span { color: var(--text); font-weight: 400; }
+.press__outlet span::before { content: ", "; }
+.press a { font-weight: 500; }
+.press__year { margin-top: auto; color: var(--text); font-size: 0.9375rem; }
 
 @media (min-width: 52rem) {
-  .advocacy { grid-template-columns: 5fr 6fr; align-items: center; gap: clamp(2.5rem, 5vw, 4.5rem); }
+  .advocacy { grid-template-columns: 2fr 3fr; }
   .advocacy__photo { order: -1; }
-  .press li { grid-template-columns: 5fr 8fr auto; align-items: baseline; }
+  /* Two cards on the first row and three on the second. */
+  .press ul { grid-template-columns: repeat(6, 1fr); }
+  .press li { grid-column: span 2; }
+  .press li:nth-child(-n + 2) { grid-column: span 3; }
 }
 
 /* Contact */
