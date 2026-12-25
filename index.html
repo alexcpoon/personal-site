@@ -234,8 +234,12 @@
           <li><a href="https://www.linkedin.com/in/alexcpoon/">Connect on LinkedIn</a></li>
         </ul>
       </div>
-      <!-- PLACEHOLDER: Set action to the form service's address. Use a form ID, never an email address, because this repository is public. Until then the form tells visitors it is not connected. -->
-      <form class="contact-form" id="contact-form" action="#FORM-ENDPOINT" method="post" aria-labelledby="contact-title">
+      <!-- PLACEHOLDER: Replace WEB3FORMS-ACCESS-KEY with the key from web3forms.com. The key is safe to publish. Never put an email address here, because this repository is public. Until then the form tells visitors it is not connected. -->
+      <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="post" aria-labelledby="contact-title">
+        <input type="hidden" name="access_key" value="WEB3FORMS-ACCESS-KEY">
+        <input type="hidden" name="subject" value="New message from alexcpoon.com">
+        <!-- Spam trap: People never see this box, but bots tend to check it. -->
+        <input type="checkbox" name="botcheck" hidden>
         <p class="contact-form__hint">All fields are required.</p>
         <div class="field">
           <label for="f-name">Name</label>
@@ -274,7 +278,6 @@
     <nav aria-label="Footer">
       <ul>
         <li><a href="https://www.linkedin.com/in/alexcpoon/">LinkedIn</a></li>
-        <li><a href="https://www.stellatecomms.com">Stellate Communications</a></li>
       </ul>
     </nav>
   </div>

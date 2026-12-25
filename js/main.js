@@ -57,7 +57,7 @@ form.addEventListener("submit", async (event) => {
     return;
   }
 
-  if (form.getAttribute("action").startsWith("#")) {
+  if (form.elements.access_key.value === "WEB3FORMS-ACCESS-KEY") {
     formStatus.textContent = "This form is not connected yet, so your message was not sent. Please reach me on LinkedIn.";
     return;
   }
