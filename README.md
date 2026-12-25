@@ -39,4 +39,4 @@ The target is the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. Whe
 
 The Inter typeface is used under the SIL Open Font License, in `fonts/LICENSE.txt`.
 
-The IBM logo file comes from [gilbarbara/logos](https://github.com/gilbarbara/logos) (CC0). The Stellate Communications logo comes from its [website](https://www.stellatecomms.com/). The ezCater logo file comes from ezCater's own [@ezcater/recipe](https://www.npmjs.com/package/@ezcater/recipe) package (MIT License). Company names and logos are trademarks of their owners, whatever the license on the file.
+The Stellate Communications logo comes from its [website](https://www.stellatecomms.com/). The ezCater logo file comes from ezCater's own [@ezcater/recipe](https://www.npmjs.com/package/@ezcater/recipe) package (MIT License). Company names and logos are trademarks of their owners, whatever the license on the file.
