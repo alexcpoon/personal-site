@@ -16,12 +16,12 @@ Run `python3 -m http.server 8000` in this folder, then open http://localhost:800
 This command lists everything still to fill in or remove. It should print nothing on launch day.
 
 ```sh
-grep -nE "FORM-ENDPOINT|PLACEHOLDER|PRE-LAUNCH|\[(VISIONSCRIBE|CLIENT)" index.html
+grep -nE "FORM-ENDPOINT|PLACEHOLDER|PRE-LAUNCH|\[CLIENT" index.html
 ```
 
 1. Delete the `noindex` line in `index.html`. Until then, search engines are told to skip the site.
 2. Set the contact form's `action` to a form service, and send a test message. Use a form ID, not an email address: This repository is public.
-3. Add the VisionScribe image and the client site screenshot, each with alt text.
+3. Add the client site screenshot, with alt text.
 4. Delete the `PLACEHOLDER` and `PRE-LAUNCH` comments.
 
 ## Accessibility
