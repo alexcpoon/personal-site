@@ -16,13 +16,21 @@ Run `python3 -m http.server 8000` in this folder, then open http://localhost:800
 This command lists everything still to fill in or remove. It should print nothing on launch day.
 
 ```sh
-grep -nE "FORM-ENDPOINT|PLACEHOLDER|PRE-LAUNCH|\[CLIENT" index.html
+grep -nE "FORM-ENDPOINT|PLACEHOLDER|PRE-LAUNCH" index.html
 ```
 
 1. Delete the `noindex` line in `index.html`. Until then, search engines are told to skip the site.
 2. Set the contact form's `action` to a form service, and send a test message. Use a form ID, not an email address: This repository is public.
-3. Add the client site screenshot, with alt text.
+3. Replace the Stellate Communications text with its logo.
 4. Delete the `PLACEHOLDER` and `PRE-LAUNCH` comments.
+
+## Bring back "Featured work"
+
+The section is still in `index.html`, inside a comment that starts with `HIDDEN`.
+
+1. Delete that line and the `-->` line that closes the comment.
+2. Replace the `project__media` div with the client site screenshot: `<img class="project__media" src="images/…" width="…" height="…" alt="…" loading="lazy">`.
+3. Add `<li><a href="#work">Work</a></li>` to the main menu.
 
 ## Accessibility
 
@@ -31,3 +39,5 @@ The target is the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. Whe
 ## Credits
 
 The Inter typeface is used under the SIL Open Font License, in `fonts/LICENSE.txt`.
+
+The IBM logo file comes from [gilbarbara/logos](https://github.com/gilbarbara/logos) (CC0). The ezCater logo file comes from ezCater's own [@ezcater/recipe](https://www.npmjs.com/package/@ezcater/recipe) package (MIT License). Company names and logos are trademarks of their owners, whatever the license on the file.

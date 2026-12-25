@@ -72,12 +72,10 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul>
-        <li><a href="#work">Work</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#advocacy">Advocacy</a></li>
-        <li><a href="https://www.linkedin.com/in/alexcpoon/">LinkedIn<svg class="icon-external" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
         <li><a class="button button--primary button--small" href="#contact">Get in touch</a></li>
       </ul>
     </nav>
@@ -96,7 +94,6 @@
         <p class="hero__intro">A decade of building products at IBM, Wayfair, Toast, Chewy, and ezCater. Now I'm building websites that help scientists share their work.</p>
         <div class="hero__actions">
           <a class="button button--light" href="#contact">Get in touch</a>
-          <a class="button button--outline" href="#work">See my work</a>
           <a class="hero__link" href="https://www.linkedin.com/in/alexcpoon/">Connect on LinkedIn<svg class="icon-external" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
         </div>
       </div>
@@ -111,16 +108,19 @@
     <div class="container experience__inner">
       <h2 class="experience__title" id="exp-title">Engineering and product roles at</h2>
       <ul class="logos">
-        <li><img src="images/logo-ibm.webp" width="276" height="115" alt="IBM"></li>
-        <li><img src="images/logo-wayfair.webp" width="280" height="75" alt="Wayfair"></li>
-        <li><img src="images/logo-toast.webp" width="269" height="75" alt="Toast"></li>
-        <li><img src="images/logo-chewy.webp" width="286" height="90" alt="Chewy"></li>
-        <li class="logos__text">ezCater</li>
+        <li><img src="images/logo-ibm.svg" width="512" height="205" alt="IBM logo: Blue letters made of horizontal stripes"></li>
+        <li><img src="images/logo-wayfair.webp" width="280" height="75" alt="Wayfair logo: Purple lettering beside a green, yellow, and purple pinwheel"></li>
+        <li><img src="images/logo-toast.webp" width="269" height="75" alt="Toast logo: Orange lettering beside the outline of a slice of toast"></li>
+        <li><img src="images/logo-chewy.webp" width="286" height="90" alt="Chewy logo: Rounded, bouncing blue letters"></li>
+        <!-- PLACEHOLDER: Replace the text with Stellate's full-color logo and descriptive alt text. -->
+        <li class="logos__text">Stellate Communications</li>
+        <li><img src="images/logo-ezcater.svg" width="126" height="32" alt="ezCater logo: Green lettering with the letters e and z inside a rectangle"></li>
       </ul>
       <p class="experience__note">Software engineering, e-commerce, and food tech</p>
     </div>
   </section>
 
+  <!-- HIDDEN: "Featured work". The README explains how to bring it back.
   <section class="section" id="work" aria-labelledby="work-title">
     <div class="container work">
       <h2 id="work-title">Featured work</h2>
@@ -130,11 +130,11 @@
           <p class="eyebrow">Web developer</p>
           <p>Great research deserves a website that does it justice. I build clear, accessible sites that help scientists, labs, and research organizations reach the public, funders, and fellow researchers. I work in partnership with <a href="https://www.stellatecomms.com">Stellate Communications</a>, a communications firm built by scientists, for scientists.</p>
         </div>
-        <!-- PLACEHOLDER: Replace this div with <img src="images/…" width="…" height="…" alt="…" loading="lazy">. -->
         <div class="project__media" role="img" aria-label="Placeholder for a screenshot of a science website">[CLIENT SITE SCREENSHOT]</div>
       </article>
     </div>
   </section>
+  -->
 
   <section class="section section--tint" id="services" aria-labelledby="services-title">
     <div class="container">
@@ -191,6 +191,10 @@
         <h2 id="advocacy-title">Advocacy</h2>
         <p>I am a Chinese-American transgender man. Over the years, I've shared my experiences navigating gender through my 8 years of single-sex education, competitive sports teams, and workplace dynamics with various news and media outlets.</p>
         <p>I have experience with helping companies reshape their policies to be more inclusive for LGBT employees and minorities. I enjoy mentoring LGBT youth.</p>
+        <picture>
+          <source srcset="images/alex-poon-advocacy.webp" type="image/webp">
+          <img class="advocacy__photo" src="images/alex-poon-advocacy.jpg" width="534" height="534" loading="lazy" alt="Alex Poon smiling outdoors in front of green shrubs, wearing a black T-shirt that reads, This is what trans looks like">
+        </picture>
       </div>
       <div>
         <h3 class="press__title">In the press</h3>
