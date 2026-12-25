@@ -153,7 +153,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .section__intro { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 3rem; color: var(--text); font-size: 1.1875rem; }
 .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.75rem), 1fr)); gap: 1.5rem; }
 .card { display: flex; flex-direction: column; gap: 1rem; padding: clamp(1.75rem, 3vw, 2.25rem); border: 1px solid var(--line); border-radius: 16px; background: #fff; color: var(--text); }
-.card svg { color: var(--blue); stroke-width: 1.8; }
+.card svg { color: var(--blue); stroke-width: 1.75; }
 .card h3 { font-size: 1.5rem; }
 .card .text-link { margin-top: auto; }
 
@@ -163,7 +163,13 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .on-dark .prose { color: var(--on-dark); }
 
 /* About */
-.about__photo { width: 100%; max-width: 24rem; margin-top: 1.5rem; border-radius: 16px; }
+.about { grid-template-columns: 1fr; row-gap: 1.5rem; }
+.about__photo { width: 100%; max-width: 24rem; border-radius: 16px; }
+@media (min-width: 46rem) {
+  .about { grid-template-columns: 1fr 1fr; }
+  .about h2 { grid-column: 1 / -1; }
+  .about .prose { margin-top: -0.4em; } /* Lines up the tops of the letters with the top of the photo. */
+}
 
 /* Press list, in the Advocacy section */
 .press { margin-top: clamp(2.5rem, 6vw, 4rem); }
