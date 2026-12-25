@@ -58,7 +58,7 @@ form.addEventListener("submit", async (event) => {
   }
 
   if (form.getAttribute("action").startsWith("#")) {
-    formStatus.textContent = "This form is not connected yet, so your message was not sent. Please reach me on LinkedIn.";
+    formStatus.textContent = "This form is not connected yet, so your message was not sent. Please reach Alex on LinkedIn.";
     return;
   }
 
@@ -74,7 +74,7 @@ form.addEventListener("submit", async (event) => {
     form.reset();
     formStatus.textContent = "Thank you. Your message was sent.";
   } catch {
-    formStatus.textContent = "Your message was not sent. Please try again, or reach me on LinkedIn.";
+    formStatus.textContent = "Your message was not sent. Please try again, or reach Alex on LinkedIn.";
   } finally {
     submitButton.removeAttribute("aria-disabled");
   }
