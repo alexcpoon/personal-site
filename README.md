@@ -37,6 +37,6 @@ The target is the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. Whe
 
 ## Credits
 
-The Inter typeface is used under the SIL Open Font License, in `fonts/LICENSE.txt`. The service icons come from [Lucide](https://lucide.dev) under the ISC License, in `images/LICENSE-lucide.txt`.
+The Inter typeface is used under the SIL Open Font License, in `fonts/LICENSE.txt`. The product icon was drawn for this site. The other service icons come from [Lucide](https://lucide.dev) under the ISC License, in `images/LICENSE-lucide.txt`.
 
 The Stellate Communications logo comes from its [website](https://www.stellatecomms.com/). The ezCater logo comes from its [website](https://www.ezcater.com/). Company names and logos are trademarks of their owners, whatever the license on the file.
