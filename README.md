@@ -21,8 +21,7 @@ grep -nE "FORM-ENDPOINT|PLACEHOLDER|PRE-LAUNCH" index.html
 
 1. Delete the `noindex` line in `index.html`. Until then, search engines are told to skip the site.
 2. Set the contact form's `action` to a form service, and send a test message. Use a form ID, not an email address: This repository is public.
-3. Replace the Stellate Communications text with its logo.
-4. Delete the `PLACEHOLDER` and `PRE-LAUNCH` comments.
+3. Delete the `PLACEHOLDER` and `PRE-LAUNCH` comments.
 
 ## Bring back "Featured work"
 
@@ -40,4 +39,4 @@ The target is the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. Whe
 
 The Inter typeface is used under the SIL Open Font License, in `fonts/LICENSE.txt`.
 
-The IBM logo file comes from [gilbarbara/logos](https://github.com/gilbarbara/logos) (CC0). The ezCater logo file comes from ezCater's own [@ezcater/recipe](https://www.npmjs.com/package/@ezcater/recipe) package (MIT License). Company names and logos are trademarks of their owners, whatever the license on the file.
+The IBM logo file comes from [gilbarbara/logos](https://github.com/gilbarbara/logos) (CC0). The Stellate Communications logo comes from its [website](https://www.stellatecomms.com/). The ezCater logo file comes from ezCater's own [@ezcater/recipe](https://www.npmjs.com/package/@ezcater/recipe) package (MIT License). Company names and logos are trademarks of their owners, whatever the license on the file.
