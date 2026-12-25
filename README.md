@@ -16,12 +16,12 @@ Run `python3 -m http.server 8000` in this folder, then open http://localhost:800
 This command lists everything still to fill in or remove. It should print nothing on launch day.
 
 ```sh
-grep -nE "WEB3FORMS-ACCESS-KEY|PLACEHOLDER|PRE-LAUNCH" index.html
+grep -nE "PRE-LAUNCH" index.html
 ```
 
 1. Delete the `noindex` line in `index.html`. Until then, search engines are told to skip the site.
-2. Replace `WEB3FORMS-ACCESS-KEY` in `index.html` with the access key from [Web3Forms](https://web3forms.com), and send a test message. The key is safe to publish. Don't add an email address: This repository is public.
-3. Delete the `PLACEHOLDER` and `PRE-LAUNCH` comments.
+2. Delete the `PRE-LAUNCH` comment.
+3. Send a test message from the published site. The form uses [Web3Forms](https://web3forms.com), and its access key in `index.html` is safe to publish. Do not add an email address: This repository is public.
 
 ## Bring back "Featured work"
 
