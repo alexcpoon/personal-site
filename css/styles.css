@@ -134,9 +134,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 /* Experience */
 .experience { border-bottom: 1px solid var(--line); }
 .experience__inner { display: flex; flex-direction: column; align-items: center; gap: 1.75rem; padding-block: 3.5rem; text-align: center; }
-.experience__title, .experience__note { text-wrap: balance; }
-.experience__title { color: var(--text); font-size: 0.9375rem; font-weight: 600; line-height: 1.6; letter-spacing: 0.08em; text-transform: uppercase; }
-.experience__note { color: var(--text); font-size: 0.9375rem; }
+.experience__title { text-wrap: balance; color: var(--text); font-size: 0.9375rem; font-weight: 600; line-height: 1.6; letter-spacing: 0.08em; text-transform: uppercase; }
 .logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; width: 100%; }
 .logos li { display: flex; flex: 1 1 8.5rem; max-width: 14rem; align-items: center; justify-content: center; min-height: 5.5rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: 12px; }
 .logos img { width: auto; max-width: min(100%, 8.25rem); max-height: 2.5rem; }
@@ -158,6 +156,10 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .card svg { color: var(--blue); stroke-width: 1.5; }
 .card h3 { font-size: 1.5rem; }
 .card .text-link { margin-top: auto; }
+/* Cards in one row share row heights, so their text lines up even when a heading wraps. */
+@supports (grid-template-rows: subgrid) {
+  .services .card { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+}
 
 /* Two-column text */
 .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); align-items: start; gap: clamp(1.5rem, 5vw, 4rem); }
