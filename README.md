@@ -31,4 +31,4 @@ The target is the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. Whe
 
 The Inter typeface is used under the SIL Open Font License, in `fonts/LICENSE.txt`. The product icon was drawn for this site. The other service icons come from [Lucide](https://lucide.dev) under the ISC License, in `images/LICENSE-lucide.txt`. The LinkedIn and GitHub icons come from [Bootstrap Icons](https://icons.getbootstrap.com) under the MIT License, in `images/LICENSE-bootstrap-icons.txt`.
 
-The Stellate Communications logo comes from its [website](https://www.stellatecomms.com/). The ezCater logo comes from its [website](https://www.ezcater.com/). Company names and logos are trademarks of their owners, whatever the license on the file.
+The Stellate Communications logo comes from its [website](https://www.stellatecomms.com/). The ezCater logo comes from its [website](https://www.ezcater.com/). The IBM logo comes from IBM's [Carbon for IBM.com](https://github.com/carbon-design-system/carbon-for-ibm-dotcom) package. Company names and logos are trademarks of their owners, whatever the license on the file.
