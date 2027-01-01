@@ -69,6 +69,11 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .section--short { padding-block: clamp(3.5rem, 7vw, 5rem); }
 .section--tint { background: var(--tint); }
 
+/* LinkedIn allows its logo in blue, black, or white only, so hover changes the background. */
+.icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-inline: -0.375rem; border-radius: 8px; color: #fff; }
+.site-footer .icon-link { margin-inline: -0.625rem; }
+.icon-link:hover { background: rgb(255 255 255 / 0.16); }
+.icon-link svg { fill: currentColor; stroke: none; }
 .skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 10; padding: 0.75rem 1rem; border-radius: 8px; background: var(--navy); color: #fff; }
 .skip-link:hover { color: #fff; }
 .skip-link:focus { top: 0.5rem; }
@@ -186,9 +191,6 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 
 /* Contact */
 .contact__copy { display: flex; flex-direction: column; gap: 1.25rem; color: var(--on-dark); font-size: 1.1875rem; }
-.contact__links { display: flex; flex-direction: column; gap: 0.75rem; color: #fff; font-size: 1.0625rem; font-weight: 600; }
-.contact__links a { color: #fff; }
-.contact__links a:hover { color: var(--blue-light); }
 .contact-form { --focus: var(--blue); display: flex; flex-direction: column; gap: 1.25rem; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: 16px; background: #fff; color: var(--ink); }
 .contact-form__hint, .contact-form__status { color: var(--text); font-size: 0.9375rem; }
 .contact-form__status:empty, .field__error:empty { display: none; }
@@ -204,8 +206,6 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .site-footer { background: var(--ink); color: #c3cbd6; font-size: 0.9375rem; }
 .site-footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; }
 .site-footer ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
-.site-footer a { display: inline-block; padding-block: 0.375rem; color: inherit; }
-.site-footer a:hover { color: #fff; }
 
 /* 404 page */
 .not-found { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1.5rem; min-height: 100vh; }
