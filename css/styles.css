@@ -69,9 +69,11 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .section--short { padding-block: clamp(3.5rem, 7vw, 5rem); }
 .section--tint { background: var(--tint); }
 
-/* LinkedIn allows its logo in blue, black, or white only, so hover changes the background. */
-.icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-inline: -0.375rem; border-radius: 8px; color: #fff; }
-.site-footer .icon-link { margin-inline: -0.625rem; }
+/* The icons stay white on hover, for contrast and because LinkedIn limits its logo to blue, black, or white. */
+.icon-links { display: flex; flex-wrap: wrap; margin-inline: -0.375rem; }
+.site-footer .icon-links { margin-inline: -0.625rem; }
+.icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border-radius: 8px; }
+.icon-link, .icon-link:hover { color: #fff; }
 .icon-link:hover { background: rgb(255 255 255 / 0.16); }
 .icon-link svg { fill: currentColor; stroke: none; }
 .skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 10; padding: 0.75rem 1rem; border-radius: 8px; background: var(--navy); color: #fff; }
@@ -205,7 +207,6 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 /* Footer */
 .site-footer { background: var(--ink); color: #c3cbd6; font-size: 0.9375rem; }
 .site-footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; }
-.site-footer ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
 
 /* 404 page */
 .not-found { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1.5rem; min-height: 100vh; }
