@@ -39,7 +39,7 @@ body {
 
 h1, h2, h3, p, ul { margin: 0; }
 p { text-wrap: pretty; } /* Avoids leaving one word alone on the last line. */
-ul { padding: 0; list-style: none; }
+ul { padding: 0; list-style: none; } /* Lists outside a nav need role="list", or Safari stops announcing them as lists. */
 img { display: block; max-width: 100%; height: auto; }
 
 h2 {
@@ -50,6 +50,9 @@ h2 {
 }
 
 h3 { color: var(--navy); line-height: 1.25; }
+
+/* Long words break only when they can't fit, such as with very large text on a phone. */
+h1, h2, h3, p, .text-link, .button { overflow-wrap: anywhere; }
 
 a { color: var(--blue); }
 a:hover { color: var(--blue-dark); }
@@ -138,6 +141,13 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .pills { display: flex; flex-wrap: wrap; gap: 0.625rem; }
 .pills li { padding: 0.375rem 0.875rem; border: 1px solid #3b5a85; border-radius: 999px; color: #bfdbfe; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
 
+/* Very large text on a phone: em here follows the visitor's own text size, so this never applies at the default size. */
+@media (max-width: 16em) {
+  .container { padding-inline: 0.5rem; }
+  .card, .contact-form { padding: 1rem; }
+  h1, h2, h3, p { hyphens: auto; }
+}
+
 /* Experience */
 .experience { border-bottom: 1px solid var(--line); }
 .experience__inner { display: flex; flex-direction: column; align-items: center; gap: 1.75rem; padding-block: 3.5rem; text-align: center; }
@@ -162,7 +172,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .card { display: flex; flex-direction: column; gap: 1rem; padding: clamp(1.75rem, 3vw, 2.25rem); border: 1px solid var(--line); border-radius: 16px; background: #fff; color: var(--text); }
 .card svg { color: var(--blue); stroke-width: 1.5; }
 .card h3 { font-size: 1.5rem; }
-.card .text-link { margin-top: auto; }
+.card .text-link { justify-self: start; margin-top: auto; }
 /* Cards in one row share row heights, so their text lines up even when a heading wraps. */
 @supports (grid-template-rows: subgrid) {
   .services .card { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
@@ -195,11 +205,16 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .contact__copy { display: flex; flex-direction: column; gap: 1.25rem; color: var(--on-dark); font-size: 1.1875rem; }
 .contact-form { --focus: var(--blue); display: flex; flex-direction: column; gap: 1.25rem; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: 16px; background: #fff; color: var(--ink); }
 .contact-form__hint, .contact-form__status { color: var(--text); font-size: 0.9375rem; }
-.contact-form__status:empty, .field__error:empty { display: none; }
+.field__error:empty { display: none; }
+/* Stays in the page while empty, so screen readers announce the first message. The margin cancels the form's gap. */
+.contact-form__status:empty { margin-top: -1.25rem; }
 .field { display: flex; flex-direction: column; gap: 0.5rem; }
 .field label { font-size: 0.9375rem; font-weight: 600; }
 .field input, .field select, .field textarea { width: 100%; min-height: 3rem; padding: 0.75rem 0.875rem; border: 1.5px solid var(--field-line); border-radius: 8px; background: #fff; color: inherit; font: inherit; }
 .field select { appearance: none; padding-right: 2.5rem; text-overflow: ellipsis; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b1f3a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.875rem center / 1.25rem; }
+@media (forced-colors: active) {
+  .field select { appearance: auto; background-image: none; } /* The browser's own arrow follows the visitor's colors. */
+}
 .field textarea { resize: vertical; }
 .field [aria-invalid="true"] { border-color: var(--error); }
 .field__error { color: var(--error); font-size: 0.9375rem; font-weight: 500; }
@@ -207,6 +222,9 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 /* Footer */
 .site-footer { background: var(--ink); color: #c3cbd6; font-size: 0.9375rem; }
 .site-footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; }
+
+.site-footer p a { color: inherit; }
+.site-footer p a:hover { color: #fff; }
 
 /* 404 page */
 .not-found { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1.5rem; min-height: 100vh; }

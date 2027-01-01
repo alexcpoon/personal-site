@@ -69,7 +69,10 @@ form.addEventListener("submit", async (event) => {
     form.reset();
     formStatus.textContent = "Thank you. Your message was sent.";
   } catch {
-    formStatus.textContent = "Your message was not sent. Please try again, or reach me on LinkedIn.";
+    const link = document.createElement("a");
+    link.href = "https://www.linkedin.com/in/alexcpoon/";
+    link.textContent = "LinkedIn";
+    formStatus.replaceChildren("Your message was not sent. Please try again, or reach me on ", link, ".");
   } finally {
     submitButton.removeAttribute("aria-disabled");
   }
